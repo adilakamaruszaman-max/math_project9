@@ -1,0 +1,657 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculus in Agro-Product Technology: MD2 Pineapple Ripening Kinetics</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- KaTeX CSS & JS for beautiful math typesetting -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .math-font {
+            font-family: 'Fira Code', monospace;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <header class="bg-emerald-900 text-white shadow-md border-b-4 border-amber-500 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-amber-500 text-emerald-950 p-2.5 rounded-xl shadow-inner flex items-center justify-center">
+                    <i class="fa-solid fa-seedling text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-extrabold tracking-tight">Agro-Product Bio-Analytics</h1>
+                    <p class="text-xs text-emerald-300 font-medium tracking-wider uppercase">SFP: Agro Product Technology — Applied Calculus</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 bg-emerald-950/50 px-3.5 py-1.5 rounded-full border border-emerald-700/50 text-xs text-emerald-200">
+                <span class="inline-block w-2.5 h-2.5 bg-amber-500 rounded-full animate-ping"></span>
+                <span>Interactive Learning Engine</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        
+        <!-- Welcome Banner and Context -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 md:p-8 mb-8 relative overflow-hidden">
+            <div class="absolute right-0 top-0 translate-x-1/4 -translate-y-1/4 w-96 h-96 bg-emerald-50 rounded-full -z-10 blur-3xl opacity-50"></div>
+            <div class="flex flex-col lg:flex-row gap-8 items-start">
+                <div class="lg:w-2/3">
+                    <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold uppercase tracking-wider mb-4">Case Study: MD2 Pineapple Sweetness Profile</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900 leading-tight mb-4">Optimizing Sweetness Accumulation via Derivatives</h2>
+                    <p class="text-slate-600 leading-relaxed mb-4 text-base">
+                        In Malaysian agro-processing, the <strong>MD2 Pineapple cultivar</strong> is highly prized for its exceptional sweetness, low acidity, and golden pulp. However, harvesting too early results in starchy, sour fruit, while harvesting too late leads to over-fermentation and decay. 
+                    </p>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        By mapping total soluble solids (expressed in <strong>°Brix</strong>) over the weeks post-anthesis (WPA), we get a growth profile curve \(f(x)\). Its calculus derivative, \(f'(x)\), represents the <strong>instantaneous rate of sugar accumulation</strong>. Understanding exactly when this rate peaks and levels off allows agro-product professionals to precisely program harvesting logistics, canning formulas, and export shipments.
+                    </p>
+                    <div class="flex flex-wrap gap-4 text-xs font-medium text-slate-500">
+                        <span class="flex items-center gap-1.5 bg-slate-100 px-3 py-1.5 rounded-lg">
+                            <i class="fa-solid fa-book-open text-emerald-600"></i> MARDI Postharvest Standards
+                        </span>
+                        <span class="flex items-center gap-1.5 bg-slate-100 px-3 py-1.5 rounded-lg">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i> LPNM Maturity Indices (MS 1125)
+                        </span>
+                    </div>
+                </div>
+                <div class="lg:w-1/3 w-full bg-amber-50 border border-amber-200 rounded-xl p-5">
+                    <h3 class="font-bold text-amber-900 flex items-center gap-2 mb-2">
+                        <i class="fa-solid fa-circle-info"></i> Agro-Tech Insight
+                    </h3>
+                    <p class="text-xs text-amber-800 leading-relaxed">
+                        According to the <strong>Malaysian Pineapple Industry Board (LPNM)</strong>, fresh fruits destined for high-end export markets need a Brix value of at least <strong>12° to 14°Brix</strong>. At the same time, processing plants (for premium juices or cubes) seek a profile where sugar levels have stabilized close to <strong>16°Brix</strong> to minimize sugar additives during canning.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analytics & Graph Section Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- Left Panel: Interactive controls & math equations -->
+            <div class="lg:col-span-5 flex flex-col gap-8">
+                
+                <!-- Mathematical Models Panel -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
+                    <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2 mb-4 border-b pb-3 border-slate-100">
+                        <i class="fa-solid fa-calculator text-emerald-600"></i> Bioscience Mathematical Model
+                    </h3>
+                    <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                        Sweetness accumulation in fruit tissues follows a <strong>Logistic Growth Curve</strong>, representing early slow growth, rapid transition synthesis, and late maturity plateaus:
+                    </p>
+
+                    <!-- Beautifully rendered math formulas with KaTeX -->
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-100 space-y-4 mb-4">
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">Sweetness Function, \(f(x)\):</span>
+                            <div class="text-base text-slate-800 font-medium overflow-x-auto py-1">
+                                $$f(x) = \frac{L}{1 + e^{-k(x - x_0)}} + C$$
+                            </div>
+                        </div>
+                        <div class="border-t border-slate-200/60 pt-3">
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">Instantaneous Synthesis Rate, \(f'(x)\) (Derivative):</span>
+                            <div class="text-base text-slate-800 font-medium overflow-x-auto py-1">
+                                $$f'(x) = \frac{L \cdot k \cdot e^{-k(x - x_0)}}{(1 + e^{-k(x - x_0)})^2}$$
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Parameter Definitions -->
+                    <div class="space-y-2 text-xs text-slate-600">
+                        <p><strong>Variables:</strong></p>
+                        <ul class="list-disc list-inside space-y-1 pl-1">
+                            <li><span class="font-mono text-emerald-700">x</span>: Maturity stage in Weeks Post-Anthesis (WPA).</li>
+                            <li><span class="font-mono text-emerald-700">L</span>: Maximum potential sugar accumulation capacity (Brix).</li>
+                            <li><span class="font-mono text-emerald-700">k</span>: Sugar accumulation rate coefficient (slope sensitivity).</li>
+                            <li><span class="font-mono text-emerald-700">x_0</span>: Inflection point (week of peak biological synthesis rate).</li>
+                            <li><span class="font-mono text-emerald-700">C</span>: Initial background glucose level at onset of ripening.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Live Parameter Sandbox Controller -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
+                    <div class="flex justify-between items-center mb-4 border-b pb-3 border-slate-100">
+                        <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-sliders text-emerald-600"></i> Simulated Bioscience Sandbox
+                        </h3>
+                        <button id="reset-params" class="text-xs text-emerald-700 hover:text-emerald-950 font-semibold flex items-center gap-1 bg-emerald-50 hover:bg-emerald-100 px-2.5 py-1 rounded-lg transition-colors">
+                            <i class="fa-solid fa-rotate-left"></i> Reset
+                        </button>
+                    </div>
+                    <p class="text-xs text-slate-500 mb-5 leading-relaxed">
+                        Alter biological variables below to simulate different field scenarios (e.g., nitrogen over-fertilization delaying peak ripeness, or extreme sunshine accelerating sugar synthesis).
+                    </p>
+
+                    <div class="space-y-4">
+                        <!-- Parameter L -->
+                        <div>
+                            <div class="flex justify-between items-center text-sm mb-1.5">
+                                <label for="param-l" class="font-semibold text-slate-700">Max Potential Sugars (\(L\))</label>
+                                <span class="bg-amber-100 text-amber-800 font-mono text-xs font-bold px-2 py-0.5 rounded" id="val-l">14.0 °Brix</span>
+                            </div>
+                            <input type="range" id="param-l" min="8" max="20" step="0.5" value="14" class="w-full accent-emerald-600 h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                        </div>
+
+                        <!-- Parameter k -->
+                        <div>
+                            <div class="flex justify-between items-center text-sm mb-1.5">
+                                <label for="param-k" class="font-semibold text-slate-700">Accumulation Speed Coefficient (\(k\))</label>
+                                <span class="bg-amber-100 text-amber-800 font-mono text-xs font-bold px-2 py-0.5 rounded" id="val-k">0.8</span>
+                            </div>
+                            <input type="range" id="param-k" min="0.3" max="1.5" step="0.05" value="0.8" class="w-full accent-emerald-600 h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                        </div>
+
+                        <!-- Parameter x0 -->
+                        <div>
+                            <div class="flex justify-between items-center text-sm mb-1.5">
+                                <label for="param-x0" class="font-semibold text-slate-700">Synthesis Peak Week (\(x_0\))</label>
+                                <span class="bg-amber-100 text-amber-800 font-mono text-xs font-bold px-2 py-0.5 rounded" id="val-x0">8.0 Weeks</span>
+                            </div>
+                            <input type="range" id="param-x0" min="5" max="10" step="0.2" value="8" class="w-full accent-emerald-600 h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                        </div>
+
+                        <!-- Parameter C -->
+                        <div>
+                            <div class="flex justify-between items-center text-sm mb-1.5">
+                                <label for="param-c" class="font-semibold text-slate-700">Initial Acidity/Sugar Offset (\(C\))</label>
+                                <span class="bg-amber-100 text-amber-800 font-mono text-xs font-bold px-2 py-0.5 rounded" id="val-c">3.5 °Brix</span>
+                            </div>
+                            <input type="range" id="param-c" min="1" max="6" step="0.2" value="3.5" class="w-full accent-emerald-600 h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Panel: Dynamic Chart and Calculation Engine -->
+            <div class="lg:col-span-7 flex flex-col gap-6">
+                
+                <!-- Main Analytics Chart Box -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 flex flex-col h-full">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                                <i class="fa-solid fa-chart-line text-emerald-600"></i> Maturity & Derivative Analysis Curve
+                            </h3>
+                            <p class="text-xs text-slate-500 mt-1">
+                                Click or tap on any point along the curve to run instant derivative calculations.
+                            </p>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="text-xs bg-emerald-50 text-emerald-800 px-2.5 py-1 rounded-full font-semibold border border-emerald-100 flex items-center gap-1">
+                                <span class="w-2 h-2 rounded-full bg-emerald-500"></span> f(x) TSS (Sweetness)
+                            </span>
+                            <span class="text-xs bg-amber-50 text-amber-800 px-2.5 py-1 rounded-full font-semibold border border-amber-100 flex items-center gap-1">
+                                <span class="w-2 h-2 rounded-full bg-amber-500"></span> f'(x) Accumulation Rate
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Chart Container -->
+                    <div class="relative flex-grow min-h-[350px] w-full bg-slate-50 rounded-xl p-2 border border-slate-100 mb-4">
+                        <canvas id="kineticsChart"></canvas>
+                    </div>
+
+                    <!-- Prompt Instruction Helper -->
+                    <div class="text-center py-2 bg-amber-50 rounded-xl border border-amber-200 text-xs text-amber-800 font-medium flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-hand-pointer animate-bounce text-sm"></i>
+                        <span>Click any data node on the line graph above to analyze metabolic rates!</span>
+                    </div>
+                </div>
+
+                <!-- Dynamic Calculus & Layman Decoder Panel -->
+                <div id="result-card" class="bg-gradient-to-r from-emerald-900 to-teal-950 text-white rounded-2xl shadow-lg border border-emerald-800 p-6 transition-all duration-300 transform">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-emerald-800/80 pb-4 mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-white/10 p-2 rounded-xl text-amber-400">
+                                <i class="fa-solid fa-bolt-lightning text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-extrabold text-lg text-white">Instantaneous Kinetic Analyzer</h4>
+                                <p class="text-xs text-emerald-300 font-medium">Evaluation Point: Week <span id="selected-week" class="font-bold text-amber-400">8.0</span> Post-Anthesis</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-[10px] bg-amber-500 text-emerald-950 font-bold px-2 py-1 rounded uppercase tracking-wider">
+                                Clicked Maturity Coordinate
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Live Math Calculations Display -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <!-- Function Output -->
+                        <div class="bg-emerald-950/40 border border-emerald-800 rounded-xl p-4">
+                            <span class="text-xs text-emerald-300 font-bold uppercase tracking-wider block mb-1">Sweetness Level, \(f(x)\)</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-3xl font-black font-mono text-amber-300" id="calc-f">10.50</span>
+                                <span class="text-sm text-emerald-200 font-semibold">°Brix</span>
+                            </div>
+                            <div class="mt-2 text-xs text-emerald-200/80 italic" id="formula-f-eval">
+                                Evaluated: \(f(8) = \dots\)
+                            </div>
+                        </div>
+
+                        <!-- Derivative Output -->
+                        <div class="bg-emerald-950/40 border border-emerald-800 rounded-xl p-4">
+                            <span class="text-xs text-emerald-300 font-bold uppercase tracking-wider block mb-1">Accumulation Speed, \(f'(x)\)</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-3xl font-black font-mono text-amber-300" id="calc-fprime">2.80</span>
+                                <span class="text-sm text-emerald-200 font-semibold">°Brix / week</span>
+                            </div>
+                            <div class="mt-2 text-xs text-emerald-200/80 italic" id="formula-fprime-eval">
+                                Evaluated: \(f'(8) = \dots\)
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Layman Explanation Output -->
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-4 relative">
+                        <span class="text-xs font-bold text-amber-400 uppercase tracking-wider block mb-1.5 flex items-center gap-1.5">
+                            <i class="fa-solid fa-graduation-cap text-sm"></i> Layman Interpretation (Agro-Product Practice)
+                        </span>
+                        <p class="text-sm text-slate-100 leading-relaxed" id="layman-explanation">
+                            At week 8.0, the MD2 Pineapple is undergoing its most rapid biological transition. Sweetness is spiking at the maximum speed of 2.80 °Brix per week. Cellular conversion of citric/malic acids into sucrose, glucose, and fructose is peak. Do not harvest now, but check fields as structural skin color transforms from green to early tinges of yellow.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Deep-Dive Scientific Accordion / Information -->
+        <section class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- Derivation Section -->
+            <div class="lg:col-span-7 bg-white rounded-2xl shadow-sm border border-slate-100 p-6 md:p-8">
+                <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-scroll text-emerald-600"></i> Mathematical Proof: Derivative Derivation
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                    For an agro-product technologist, understanding the exact calculus proof helps in writing computer programs or control loops for greenhouse climate adjustments. Let's derive \(f'(x)\) step-by-step from \(f(x)\) using the <strong>Chain Rule</strong> and the <strong>Reciprocal Rule</strong>:
+                </p>
+
+                <div class="bg-slate-50 rounded-xl p-5 border border-slate-100 overflow-x-auto text-sm space-y-4">
+                    <div>
+                        <p class="font-bold text-emerald-950 mb-1">1. Identify the base function structure:</p>
+                        <p class="text-slate-700">Let \( u(x) = 1 + e^{-k(x - x_0)} \). Then, our function is written as:</p>
+                        <p class="text-slate-800 py-1">$$f(x) = L \cdot [u(x)]^{-1} + C$$</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-emerald-950 mb-1">2. Differentiate \(u(x)\) with respect to \(x\) (using the Chain Rule):</p>
+                        <p class="text-slate-800 py-1">$$\frac{du}{dx} = \frac{d}{dx} \left( 1 + e^{-k(x-x_0)} \right) = -k \cdot e^{-k(x-x_0)}$$</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-emerald-950 mb-1">3. Apply power rule to the outer function:</p>
+                        <p class="text-slate-800 py-1">$$f'(x) = L \cdot (-1)[u(x)]^{-2} \cdot \frac{du}{dx}$$</p>
+                        <p class="text-slate-800 py-1">$$f'(x) = -L \cdot [1 + e^{-k(x-x_0)}]^{-2} \cdot \left( -k \cdot e^{-k(x-x_0)} \right)$$</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-emerald-950 mb-1">4. Simplify the final derivative product:</p>
+                        <p class="text-slate-800 py-1">$$f'(x) = \frac{L \cdot k \cdot e^{-k(x-x_0)}}{\left( 1 + e^{-k(x - x_0)} \right)^2}$$</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scientific Validation & Real Sources Section -->
+            <div class="lg:col-span-5 bg-white rounded-2xl shadow-sm border border-slate-100 p-6 md:p-8 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-4">
+                        <i class="fa-solid fa-graduation-cap text-emerald-600"></i> Agricultural Reference & Standard
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        This mathematical representation uses realistic ripening kinetic profiles based directly on research documentation from primary Malaysian agencies:
+                    </p>
+
+                    <div class="space-y-4 text-xs">
+                        <div class="p-3 bg-slate-50 rounded-xl border-l-4 border-emerald-600">
+                            <p class="font-bold text-slate-900">MARDI Research Journal (Postharvest Quality of MD2)</p>
+                            <p class="text-slate-500 mt-1">Reflects how total soluble solids rise from roughly 4.0 °Brix at fruit onset up to a maximum asymptotic saturation of 16.5 °Brix at physiological maturity (Index 4).</p>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border-l-4 border-emerald-600">
+                            <p class="font-bold text-slate-900">Malaysian Pineapple Industry Board (LPNM) Standard (MS 1125)</p>
+                            <p class="text-slate-500 mt-1">Defines maturity indices based on rind color conversion (from index 1, completely dark green, to index 4, deep gold yellow), linking visual indicators to internal sugar accumulation dynamics.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-t border-slate-100 pt-6 mt-6">
+                    <p class="text-xs text-slate-400">
+                        *Disclaimer: This visual application acts as an educational simulator designed to teach biological derivative kinetics in Agro-Product studies. Actual field variables can fluctuate slightly depending on temperature, clone, soil, and rain intensity.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>© 2026 Interactive Learning Apps for Higher Education (Malaysia). Developed for Agro-Product Technology Majors.</p>
+            <div class="flex gap-4">
+                <a href="https://www.mardi.gov.my" target="_blank" class="hover:underline text-emerald-400">MARDI Website</a>
+                <a href="https://www.mpib.gov.my" target="_blank" class="hover:underline text-emerald-400">LPNM Portal</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Javascript Logical Code -->
+    <script>
+        // Global Variables
+        let chartInstance = null;
+        let selectedWeekVal = 8.0;
+
+        // Biological default values
+        const defaults = {
+            L: 14.0,   // Max potential sweetness (Brix)
+            k: 0.8,    // S-curve steepness factor
+            x0: 8.0,   // Point of highest speed of maturation (inflection point)
+            C: 3.5     // Base sweetness level
+        };
+
+        // DOM Elements
+        const sliderL = document.getElementById('param-l');
+        const sliderK = document.getElementById('param-k');
+        const sliderX0 = document.getElementById('param-x0');
+        const sliderC = document.getElementById('param-c');
+
+        const valL = document.getElementById('val-l');
+        const valK = document.getElementById('val-k');
+        const valX0 = document.getElementById('val-x0');
+        const valC = document.getElementById('val-c');
+
+        const resetBtn = document.getElementById('reset-params');
+
+        // Dynamic output containers
+        const textSelectedWeek = document.getElementById('selected-week');
+        const textCalcF = document.getElementById('calc-f');
+        const textCalcFprime = document.getElementById('calc-fprime');
+        const mathFormulaF = document.getElementById('formula-f-eval');
+        const mathFormulaFprime = document.getElementById('formula-fprime-eval');
+        const textLayman = document.getElementById('layman-explanation');
+
+        // Math Models
+        // f(x) = L / (1 + e^(-k * (x - x0))) + C
+        function evaluateF(x, L, k, x0, C) {
+            const power = -k * (x - x0);
+            return (L / (1 + Math.exp(power))) + C;
+        }
+
+        // f'(x) = (L * k * e^(-k * (x - x0))) / (1 + e^(-k * (x - x0)))^2
+        function evaluateFPrime(x, L, k, x0, C) {
+            const power = -k * (x - x0);
+            const expVal = Math.exp(power);
+            const numerator = L * k * expVal;
+            const denominator = Math.pow(1 + expVal, 2);
+            return numerator / denominator;
+        }
+
+        // Generate Dataset spanning Weeks 4 through 14
+        function generateData(L, k, x0, C) {
+            const labels = [];
+            const fValues = [];
+            const fPrimeValues = [];
+            
+            // Generate data every 0.2 weeks for a smooth visual graph
+            for (let w = 4.0; w <= 14.1; w += 0.2) {
+                const week = parseFloat(w.toFixed(1));
+                labels.push(week);
+                fValues.push(evaluateF(week, L, k, x0, C));
+                fPrimeValues.push(evaluateFPrime(week, L, k, x0, C));
+            }
+            return { labels, fValues, fPrimeValues };
+        }
+
+        // Layman Interpretations Generator based on local biology & maturity indexes
+        function getLaymanInterpretation(week, fx, fprime, L, x0) {
+            let explanation = "";
+            const stage = week.toFixed(1);
+
+            if (week < x0 - 1.5) {
+                explanation = `At Week ${stage}, the MD2 pineapple is in the acidic vegetative transition phase. Sugar synthesis is very slow with an accumulation speed of only ${fprime.toFixed(2)} °Brix/week. The flesh is hard, white, and sour due to high malic acid levels. Do not harvest; Brix level is too low (${fx.toFixed(2)}°).`;
+            } else if (week >= x0 - 1.5 && week <= x0 + 1) {
+                explanation = `At Week ${stage}, the fruit is experiencing its **metabolic transition peak**! Driven by high solar radiation, the rate of change is soaring at ${fprime.toFixed(2)} °Brix/week. Excellent chemical conversion is active as organic acids are rapidly metabolized into free sugars. Maturity index starts turning from green to yellow at the base. High biological sensitivity!`;
+            } else if (week > x0 + 1 && week <= 12.0) {
+                explanation = `At Week ${stage}, sugar accumulation has slowed down significantly to ${fprime.toFixed(2)} °Brix/week, but absolute sweetness has reached a premium ${fx.toFixed(2)} °Brix. According to LPNM indices, this falls under **Maturity Index 2-3** (partial golden rind). Excellent timing for fresh export shipping to Europe or Middle East because of stable sweetness and reliable shelf life.`;
+            } else {
+                explanation = `At Week ${stage}, the absolute sugar concentration has hit its biological maximum plateaus of around ${fx.toFixed(2)} °Brix with a minimal rate of change (${fprime.toFixed(2)} °Brix/week). This represents **Maturity Index 4 (Fully Golden Yellow)**. Perfect for processing (canning, syrup making, premium cold-press juicing) where high natural sweetness reduces industrial processing additives.`;
+            }
+
+            return explanation;
+        }
+
+        // Dynamic Calculations Display Updater
+        function updateCalculations(week) {
+            selectedWeekVal = parseFloat(week);
+            const L = parseFloat(sliderL.value);
+            const k = parseFloat(sliderK.value);
+            const x0 = parseFloat(sliderX0.value);
+            const C = parseFloat(sliderC.value);
+
+            const fxVal = evaluateF(selectedWeekVal, L, k, x0, C);
+            const fprimeVal = evaluateFPrime(selectedWeekVal, L, k, x0, C);
+
+            // Print answers in dashboard
+            textSelectedWeek.innerText = selectedWeekVal.toFixed(1);
+            textCalcF.innerText = fxVal.toFixed(2);
+            textCalcFprime.innerText = fprimeVal.toFixed(2);
+
+            // Dynamic Math Evaluation Text for Students
+            const exponentText = `-${k.toFixed(2)}(${selectedWeekVal.toFixed(1)} - ${x0.toFixed(1)})`;
+            
+            mathFormulaF.innerHTML = `Evaluated: \\(f(${selectedWeekVal.toFixed(1)}) = \\frac{${L.toFixed(1)}}{1 + e^{${exponentText}}} + ${C.toFixed(1)} = ${fxVal.toFixed(2)}\\)`;
+            mathFormulaFprime.innerHTML = `Evaluated: \\(f'(${selectedWeekVal.toFixed(1)}) = \\frac{${L.toFixed(1)} \\times ${k.toFixed(2)} \\times e^{${exponentText}}}{(1 + e^{${exponentText}})^2} = ${fprimeVal.toFixed(2)}\\)`;
+
+            // Dynamic Layman Explanation
+            textLayman.innerHTML = getLaymanInterpretation(selectedWeekVal, fxVal, fprimeVal, L, x0);
+
+            // Re-render KaTeX math blocks on live elements
+            if (window.renderMathInElement) {
+                renderMathInElement(mathFormulaF);
+                renderMathInElement(mathFormulaFprime);
+            }
+        }
+
+        // Draw and Update the Chart.js Graphs
+        function updateChart() {
+            const L = parseFloat(sliderL.value);
+            const k = parseFloat(sliderK.value);
+            const x0 = parseFloat(sliderX0.value);
+            const C = parseFloat(sliderC.value);
+
+            // Update sliders indicator values
+            valL.innerText = `${L.toFixed(1)} °Brix`;
+            valK.innerText = `${k.toFixed(2)}`;
+            valX0.innerText = `${x0.toFixed(1)} Weeks`;
+            valC.innerText = `${C.toFixed(1)} °Brix`;
+
+            const data = generateData(L, k, x0, C);
+
+            if (chartInstance) {
+                chartInstance.data.labels = data.labels;
+                chartInstance.data.datasets[0].data = data.fValues;
+                chartInstance.data.datasets[1].data = data.fPrimeValues;
+                chartInstance.update();
+            } else {
+                const ctx = document.getElementById('kineticsChart').getContext('2d');
+                chartInstance = new Chart(ctx, {
+                    type: 'line',
+                    data: {
+                        labels: data.labels,
+                        datasets: [
+                            {
+                                label: 'Sweetness level f(x) (°Brix)',
+                                data: data.fValues,
+                                borderColor: '#10b981', // Emerald 500
+                                backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                                borderWidth: 3.5,
+                                yAxisID: 'y',
+                                pointBackgroundColor: '#047857',
+                                pointHoverRadius: 8,
+                                pointHoverBackgroundColor: '#fbbf24', // Yellow 400
+                                tension: 0.1
+                            },
+                            {
+                                label: 'Sugar accumulation rate f\'(x) (°Brix/week)',
+                                data: data.fPrimeValues,
+                                borderColor: '#f59e0b', // Amber 500
+                                backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                                borderWidth: 3,
+                                borderDash: [4, 4],
+                                yAxisID: 'y1',
+                                pointBackgroundColor: '#b45309',
+                                pointHoverRadius: 8,
+                                pointHoverBackgroundColor: '#10b981',
+                                tension: 0.1
+                            }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        interaction: {
+                            mode: 'index',
+                            intersect: false,
+                        },
+                        plugins: {
+                            legend: {
+                                display: false // Using custom legend in UI
+                            },
+                            tooltip: {
+                                callbacks: {
+                                    label: function(context) {
+                                        let label = context.dataset.label || '';
+                                        if (label) {
+                                            label += ': ';
+                                        }
+                                        if (context.parsed.y !== null) {
+                                            label += context.parsed.y.toFixed(2);
+                                        }
+                                        return label;
+                                    }
+                                }
+                            }
+                        },
+                        scales: {
+                            x: {
+                                title: {
+                                    display: true,
+                                    text: 'Weeks Post-Anthesis (WPA)',
+                                    color: '#475569',
+                                    font: {
+                                        size: 11,
+                                        weight: 'bold'
+                                    }
+                                },
+                                grid: {
+                                    color: '#f1f5f9'
+                                }
+                            },
+                            y: {
+                                type: 'linear',
+                                display: true,
+                                position: 'left',
+                                title: {
+                                    display: true,
+                                    text: 'Sweetness (°Brix)',
+                                    color: '#047857',
+                                    font: {
+                                        size: 11,
+                                        weight: 'bold'
+                                    }
+                                },
+                                min: 0,
+                                max: 26,
+                                grid: {
+                                    color: '#f1f5f9'
+                                }
+                            },
+                            y1: {
+                                type: 'linear',
+                                display: true,
+                                position: 'right',
+                                title: {
+                                    display: true,
+                                    text: 'Accumulation Speed (°Brix/week)',
+                                    color: '#b45309',
+                                    font: {
+                                        size: 11,
+                                        weight: 'bold'
+                                    }
+                                },
+                                min: 0,
+                                max: 6,
+                                grid: {
+                                    drawOnChartArea: false // only want the grid lines for one axis
+                                }
+                            }
+                        },
+                        onClick: (evt, activeElements) => {
+                            if (activeElements.length > 0) {
+                                const firstPoint = activeElements[0];
+                                const index = firstPoint.index;
+                                const week = chartInstance.data.labels[index];
+                                updateCalculations(week);
+                            }
+                        }
+                    }
+                });
+            }
+
+            // Also keep computations matched
+            updateCalculations(selectedWeekVal);
+        }
+
+        // Setup Slider Listeners
+        [sliderL, sliderK, sliderX0, sliderC].forEach(slider => {
+            slider.addEventListener('input', () => {
+                updateChart();
+            });
+        });
+
+        // Setup Reset Button Listener
+        resetBtn.addEventListener('click', () => {
+            sliderL.value = defaults.L;
+            sliderK.value = defaults.k;
+            sliderX0.value = defaults.x0;
+            sliderC.value = defaults.C;
+            selectedWeekVal = 8.0;
+            updateChart();
+        });
+
+        // Initialize application once window finishes loading
+        window.onload = function() {
+            updateChart();
+        };
+    </script>
+</body>
+</html></pre>
+        </body>
+    </html>
